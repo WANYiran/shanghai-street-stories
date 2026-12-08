@@ -408,14 +408,14 @@ html,body{overflow:auto!important;height:auto!important}
   </div>
 </section>
 
-<!-- ===================== 12 资料来源 · 结尾 ===================== -->
+<!-- ===================== 12 结尾 ===================== -->
 <section class="slide" style="background:var(--ink)">
-  <svg class="rise" style="position:absolute;left:520px;top:300px;opacity:.9" width="300" height="600" viewBox="0 0 560 680" fill="none" stroke="#E9E271" stroke-width="2.5">
+  <svg class="rise" style="position:absolute;right:140px;top:110px;opacity:.9" width="520" height="640" viewBox="0 0 560 680" fill="none" stroke="#E9E271" stroke-width="2.5">
     <path d="M40 680V250A240 240 0 0 1 520 250V680"/>
     <path d="M100 680V262A180 180 0 0 1 460 262V680" stroke="rgba(239,234,224,.4)"/>
     <path d="M160 680V274A120 120 0 0 1 400 274V680" stroke="#C6DAEA"/>
   </svg>
-  <div class="on-ink" style="position:absolute;left:100px;top:0;bottom:0;width:520px;display:flex;flex-direction:column;justify-content:center">
+  <div class="on-ink" style="position:absolute;left:100px;top:0;bottom:0;width:640px;display:flex;flex-direction:column;justify-content:center">
     <div class="en rise">Thank You · Q&amp;A</div>
     <h2 class="h-xl rise d1" style="margin-top:22px;font-size:112px;color:var(--paper)">谢谢聆听</h2>
     <p class="rise d2" style="margin-top:30px;font-size:22px;letter-spacing:.08em;color:rgba(239,234,224,.75)">下一次路过，记得拐个弯。</p>
@@ -423,12 +423,7 @@ html,body{overflow:auto!important;height:auto!important}
       <span class="chip y" style="color:var(--ink)">组员 A</span><span class="chip b" style="color:var(--ink)">组员 B</span><span class="chip" style="border-color:rgba(239,234,224,.5);color:var(--paper)">2026.12.09</span>
     </div>
   </div>
-  <div class="rise d2" style="position:absolute;right:56px;top:56px;bottom:56px;width:640px;border-radius:22px;background:var(--paper);padding:34px 38px;overflow:hidden">
-    <div class="h-s">资料来源</div>
-    <ol id="refs" style="margin-top:14px;padding-left:18px;font-size:11.5px;line-height:1.62;color:var(--ink-2)"></ol>
-    <div class="h-s" style="margin-top:16px;font-size:15px">图片来源</div>
-    <p id="credits" style="margin-top:8px;font-size:11px;line-height:1.6;color:var(--ink-2)"></p>
-  </div>
+  <p id="credits" class="rise d3" style="position:absolute;left:100px;right:100px;bottom:34px;font-size:10.5px;line-height:1.6;color:rgba(239,234,224,.38)"></p>
 </section>
 
 </div></div>
@@ -593,8 +588,7 @@ $('dirs').innerHTML=DIRS.map((d,k)=>{const [bg,fg]=OPP_STYLE[d.style];return `
     </div>
   </article>`}).join('');
 
-$('refs').innerHTML=REFS.map(r=>`<li>${r}</li>`).join('');
-$('credits').innerHTML=CREDITS;
+$('credits').innerHTML='图片来源：'+CREDITS;
 
 /* ================= 翻页 ================= */
 const slides=[...document.querySelectorAll('.slide')], stage=$('stage');
