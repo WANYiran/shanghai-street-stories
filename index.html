@@ -67,6 +67,9 @@ body.instant .slide{transition:none!important}
 .ph .tag{position:absolute;left:14px;bottom:12px;display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.12em;color:rgba(255,255,255,.92)}
 .ph .tag::before{content:"";width:16px;height:12px;border:1.5px solid currentColor;border-radius:3px;box-shadow:inset 0 0 0 2.5px transparent}
 .ph .no{position:absolute;top:12px;left:14px;font-family:var(--latin);font-size:14px;color:rgba(255,255,255,.85);letter-spacing:.1em}
+.ph.img{background-color:#9C978D;background-size:cover;background-position:center}
+.ph.img::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(0,0,0,.42));pointer-events:none}
+.ph .tag,.ph .no,.ph .ring,.ph span{z-index:1}
 .r{border-radius:18px}.r-s{border-radius:12px}
 
 /* 黄色细圈（参考图 3） */
@@ -125,8 +128,7 @@ html,body{overflow:auto!important;height:auto!important}
 
 <!-- ===================== 01 封面 ===================== -->
 <section class="slide active" style="background:var(--ink)">
-  <!-- 左侧拼贴 -->
-  <div class="ph r rise" style="position:absolute;left:56px;top:56px;width:232px;height:330px"><span class="tag">外滩 · 照片</span></div>
+  <div class="ph img r rise" style="position:absolute;left:56px;top:56px;width:232px;height:330px;background-image:url(photos/nj-night.jpg)"><span class="tag">南京东路 · 夜</span></div>
   <div class="rise d1" style="position:absolute;left:304px;top:56px;width:232px;height:330px;border-radius:18px;background:var(--paper);overflow:hidden">
     <svg viewBox="0 0 232 330" width="232" height="330" style="position:absolute;inset:0">
       <g stroke="#1C1B19" stroke-width="1.2" fill="none" opacity=".75">
@@ -141,17 +143,16 @@ html,body{overflow:auto!important;height:auto!important}
   <div class="rise d2" style="position:absolute;left:56px;top:402px;width:232px;height:442px;border-radius:18px;background:var(--yellow);padding:28px 26px;display:flex;flex-direction:column;justify-content:space-between">
     <div class="serif" style="font-size:40px;font-weight:900;line-height:1.15">一街<br>一故事</div>
     <div>
-      <div class="num" style="font-size:72px;line-height:1">10<span style="font-size:24px"> 条街</span></div>
-      <div style="font-size:13px;letter-spacing:.12em;margin-top:8px">东西 6 条 · 南北 4 条</div>
+      <div class="num" style="font-size:72px;line-height:1">9<span style="font-size:24px"> 条街</span></div>
+      <div style="font-size:13px;letter-spacing:.12em;margin-top:8px">9 个查证过的真实故事</div>
     </div>
     <svg width="44" height="44" viewBox="0 0 44 44"><rect x="0" y="0" width="19" height="19" rx="3"/><rect x="25" y="0" width="19" height="19" rx="3"/><rect x="0" y="25" width="19" height="19" rx="3"/><circle cx="34.5" cy="34.5" r="9.5"/></svg>
   </div>
-  <div class="ph r rise d3" style="position:absolute;left:304px;top:402px;width:232px;height:442px"><span class="tag">路牌 · 照片</span><div class="ring" style="width:150px;height:150px;left:40px;top:120px"></div></div>
+  <div class="ph img r rise d3" style="position:absolute;left:304px;top:402px;width:232px;height:442px;background-image:url(photos/bund-lovers1987.jpg)"><span class="tag">外滩防汛墙 · 1987</span><div class="ring" style="width:150px;height:150px;left:60px;top:210px"></div></div>
 
-  <!-- 右侧主卡片 -->
   <div class="rise d1" style="position:absolute;left:556px;top:56px;right:56px;bottom:56px;border-radius:22px;background:var(--blue);padding:64px 72px;overflow:hidden">
     <div style="display:flex;justify-content:space-between;align-items:center">
-      <span class="chip fill" style="height:32px;padding:0 16px 0 6px;gap:10px"><i style="width:22px;height:22px;border-radius:50%;background:var(--paper)"></i>中华文化体验与设计</span>
+      <span class="chip fill" style="height:32px;padding:0 16px 0 6px;gap:10px"><i style="width:22px;height:22px;border-radius:50%;background:var(--paper)"></i>扎根上海城市细节的智能漫生活设计</span>
       <span style="font-size:13px;letter-spacing:.2em">2026.12.09 · 分组调研汇报</span>
     </div>
     <div class="en" style="margin-top:96px;color:var(--ink-2)">Stories on Every Street of Shanghai</div>
@@ -173,87 +174,55 @@ html,body{overflow:auto!important;height:auto!important}
   <div class="pill">每条街上的上海故事</div>
   <div style="position:absolute;left:0;top:0;bottom:0;width:150px;background:var(--ink)"></div>
   <div class="rise" style="position:absolute;left:72px;top:96px;width:400px;height:690px;border-radius:22px;background:var(--blue);padding:22px">
-    <div class="ph r" style="width:100%;height:330px;border-radius:14px"><span class="tag">南京东路 · 主街</span></div>
-    <div class="ph r" style="width:100%;height:290px;margin-top:22px;border-radius:14px"><span class="tag">九江路 · 支路</span><div class="ring" style="width:130px;height:130px;right:36px;top:60px"></div></div>
-    <svg style="position:absolute;right:26px;top:26px" width="34" height="34" viewBox="0 0 44 44" fill="#1C1B19"><rect width="19" height="19" rx="3"/><rect x="25" width="19" height="19" rx="3"/><rect y="25" width="19" height="19" rx="3"/><circle cx="34.5" cy="34.5" r="9.5"/></svg>
+    <div class="ph img" style="width:100%;height:330px;border-radius:14px;background-image:url(photos/nj-rain.jpg)"><span class="tag">南京东路步行街</span></div>
+    <div class="ph img" style="width:100%;height:290px;margin-top:22px;border-radius:14px;background-image:url(photos/jj-yangzi.jpg)"><span class="tag">九江路 · 扬子饭店街角</span><div class="ring" style="width:130px;height:130px;right:40px;top:50px"></div></div>
   </div>
 
   <div style="position:absolute;left:540px;top:110px;width:520px">
     <div class="sec rise"><b>01</b><span>选题说明</span></div>
-    <h2 class="h-l rise d1">为什么是<br>这几条街</h2>
+    <h2 class="h-l rise d1">两个外地人<br>的一次漫游</h2>
     <div class="rise d2" style="margin-top:46px">
-      <div class="h-s">线索来源</div>
-      <p class="p" style="margin-top:8px">任务书线索 2「街与路」+ 线索 7 自主拓展。南京东路一带街区约 50–100 米，路网像一张棋盘，路名本身还藏着方向规则。</p>
+      <div class="h-s">我们是谁</div>
+      <p class="p" style="margin-top:8px">我们都是来上海上学的外地学生。南京东路来过好几次，每次都是逛完步行街、看完外滩就走，旁边的街从来没拐进去过。</p>
     </div>
     <div class="rise d3" style="margin-top:28px">
-      <div class="h-s">调研对象</div>
-      <p class="p" style="margin-top:8px">北京东路到延安东路、西藏中路到外滩之间的 10 条街。每条街找一到两个普通人过日子的故事，看它们今天还留下什么。</p>
+      <div class="h-s">线索来源</div>
+      <p class="p" style="margin-top:8px">任务书线索 2「街与路」，加上线索 7 自主拓展：不看建筑有多宏大，只找每条街上普通人过日子的故事。</p>
     </div>
     <div class="rise d4" style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap">
-      <span class="chip">街与路</span><span class="chip">小街区 · 密路网</span><span class="chip">普通人的日常</span><span class="chip">城市记忆</span>
+      <span class="chip">街与路</span><span class="chip">普通人的日常</span><span class="chip">城市记忆</span><span class="chip">citywalk</span>
     </div>
   </div>
 
   <div class="rise d2" style="position:absolute;right:72px;top:250px;width:380px;border-radius:22px;background:var(--yellow);padding:40px 38px 44px">
     <div class="h-s" style="letter-spacing:.06em">我们想回答的问题</div>
-    <p class="serif" style="margin-top:22px;font-size:24px;font-weight:700;line-height:1.55">游客挤在一条步行街上，旁边的街却藏着一百年的日常故事。怎样让人<span style="border-bottom:3px solid var(--ink)">拐个弯</span>？</p>
-    <p class="p-s" style="margin-top:26px">此处写 2–3 句选题动机，替换占位文字。</p>
+    <p class="serif" style="margin-top:22px;font-size:24px;font-weight:700;line-height:1.55">游客都挤在南京东路，旁边的街却藏着一百多年的日常故事。怎样让走过的人<span style="border-bottom:3px solid var(--ink)">不只是路过</span>？</p>
   </div>
   <svg class="star" style="right:96px;top:196px" viewBox="0 0 40 40"><g stroke="#1C1B19" stroke-width="4.5" stroke-linecap="round"><path d="M20 3V37M3 20H37M8 8L32 32M32 8L8 32"/></g></svg>
   <div class="gridtile" style="right:400px;bottom:70px"></div>
-  <div class="folio" style="left:180px"><i>↗</i>02 / 11</div>
+  <div class="folio" style="left:180px"><i>↗</i>02 / 12</div>
 </section>
 
-<!-- ===================== 03 背景：棋盘路网 ===================== -->
-<section class="slide">
-  <div class="pill">每条街上的上海故事</div>
-  <div style="position:absolute;left:72px;top:110px;width:470px">
-    <div class="sec rise"><b>02</b><span>背景 · 路网与路名</span></div>
-    <h2 class="h-l rise d1">一张<br>藏着方向的<br>棋盘</h2>
-    <p class="p rise d2" style="margin-top:30px">1860 年代起，租界用中国地名给道路命名：大致上南北向的路用省名，东西向的路用城市名。看路名，就能大概分清方向。</p>
-    <div class="rise d3" style="display:flex;gap:16px;margin-top:40px">
-      <div style="flex:1;background:var(--ink);color:var(--paper);border-radius:16px;padding:20px 22px">
-        <div class="num" style="font-size:46px;line-height:1">50–100<span style="font-size:18px"> m</span></div>
-        <div style="font-size:13px;margin-top:10px;opacity:.7">街区尺度</div>
-      </div>
-      <div style="flex:1;background:var(--blue);border-radius:16px;padding:20px 22px">
-        <div class="serif" style="font-size:30px;font-weight:900;line-height:1.1">省名</div>
-        <div style="font-size:13px;margin-top:12px">南北向 · 四川路 河南路</div>
-      </div>
-      <div style="flex:1;background:var(--paper-2);border-radius:16px;padding:20px 22px">
-        <div class="serif" style="font-size:30px;font-weight:900;line-height:1.1">城市名</div>
-        <div style="font-size:13px;margin-top:12px">东西向 · 九江路 汉口路</div>
-      </div>
-    </div>
-    <p class="todo rise d4" style="margin-top:22px">* 命名年代与规则待核对《上海租界志》，注明出处</p>
-  </div>
-  <div class="rise d2" style="position:absolute;right:56px;top:110px;width:900px;height:720px;border-radius:24px;background:#F6F2EA;box-shadow:inset 0 0 0 1px var(--line)">
-    <svg class="streetmap" data-mode="names" viewBox="0 0 900 720" width="900" height="720"></svg>
-  </div>
-  <div class="folio"><i>↗</i>03 / 11</div>
-</section>
-
-<!-- ===================== 04 漫游过程 ===================== -->
+<!-- ===================== 03 街区与路线 ===================== -->
 <section class="slide">
   <div style="position:absolute;left:0;top:0;bottom:0;width:430px;background:var(--ink)"></div>
   <div style="position:absolute;left:430px;top:0;bottom:0;width:720px;background:var(--blue)"></div>
   <div class="pill light">每条街上的上海故事</div>
 
-  <div class="on-ink" style="position:absolute;left:72px;top:110px;width:340px">
-    <div class="sec rise"><b>03</b><span>漫游过程</span></div>
-    <h2 class="h-l rise d1">一个下午<br>走完十条街</h2>
-    <p class="p rise d2" style="margin-top:26px">从人民广场出发，一路往东南绕到外滩。下午看人流最多的时候，傍晚赶到外滩看情侣。</p>
+  <div class="on-ink" style="position:absolute;left:72px;top:110px;width:330px">
+    <div class="sec rise"><b>02</b><span>漫游过程</span></div>
+    <h2 class="h-l rise d1">从人民广场<br>走到外滩</h2>
+    <p class="p rise d2" style="margin-top:26px">北到北京东路，南到延安东路，西起西藏中路，东到外滩。这一片路网横平竖直，每个街区只有 100 米左右，走几步就是一个路口。</p>
     <div class="rise d3" style="margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:26px 18px">
-      <div><div class="num" style="font-size:44px;line-height:1">3.5<span style="font-size:16px"> h</span></div><div class="p-s">漫游时长</div></div>
-      <div><div class="num" style="font-size:44px;line-height:1">6.2<span style="font-size:16px"> km</span></div><div class="p-s">步行距离</div></div>
-      <div><div class="num" style="font-size:44px;line-height:1">86<span style="font-size:16px"> 张</span></div><div class="p-s">拍摄照片</div></div>
-      <div><div class="num" style="font-size:44px;line-height:1">12<span style="font-size:16px"> 人</span></div><div class="p-s">路边采访</div></div>
+      <div><div class="num" style="font-size:48px;line-height:1">9<span style="font-size:16px"> 条街</span></div><div class="p-s">走过的街道</div></div>
+      <div><div class="num" style="font-size:48px;line-height:1">8<span style="font-size:16px"> 个点</span></div><div class="p-s">停下来看的地方</div></div>
+      <div><div class="num" style="font-size:48px;line-height:1">9<span style="font-size:16px"> 个</span></div><div class="p-s">查证过的故事</div></div>
+      <div><div class="num" style="font-size:48px;line-height:1">20<span style="font-size:16px"> 张</span></div><div class="p-s">街道影像</div></div>
     </div>
-    <p class="todo rise d4" style="margin-top:30px">* 数字为占位，按实际填写</p>
   </div>
 
   <div class="rise d2" style="position:absolute;left:470px;top:120px;width:640px;height:660px">
-    <svg class="streetmap" data-mode="route" viewBox="0 0 900 720" width="640" height="512" style="margin-top:70px"></svg>
+    <svg class="streetmap" viewBox="0 0 900 720" width="640" height="512" style="margin-top:70px"></svg>
     <div style="position:absolute;left:0;bottom:0;font-size:12px;letter-spacing:.14em;color:var(--ink-2)">示意图 · 不按比例 · 上北下南</div>
   </div>
 
@@ -261,333 +230,381 @@ html,body{overflow:auto!important;height:auto!important}
     <div class="h-s rise" style="margin-bottom:22px;letter-spacing:.06em">路线节点</div>
     <ol id="stops" class="rise d1" style="list-style:none;position:relative"></ol>
   </div>
-  <div class="folio on-ink"><i>↗</i>04 / 11</div>
+  <div class="folio on-ink"><i>↗</i>03 / 12</div>
 </section>
 
-<!-- ===================== 05 一街一故事 ===================== -->
-<section class="slide">
-  <div class="pill">每条街上的上海故事</div>
-  <div style="position:absolute;left:72px;top:110px;width:330px">
-    <div class="sec rise"><b>04</b><span>一街一故事</span></div>
-    <h2 class="h-l rise d1">每条路<br>都有人<br>在过日子</h2>
-    <p class="p rise d2" style="margin-top:26px">只挑和普通人有关的故事：买东西、谈恋爱、看报、过江。名人和建筑年表不放进来。</p>
-    <div class="rise d3" style="margin-top:34px;display:flex;flex-direction:column;gap:12px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:14px"><span style="width:28px;height:14px;border-radius:7px;background:var(--ink)"></span>东西向 · 城市名</div>
-      <div style="display:flex;align-items:center;gap:12px;font-size:14px"><span style="width:28px;height:14px;border-radius:7px;background:var(--blue-2)"></span>南北向 · 省名</div>
-      <div style="display:flex;align-items:center;gap:12px;font-size:14px"><span style="width:28px;height:14px;border-radius:7px;background:var(--yellow)"></span>重点故事</div>
-    </div>
-    <p class="todo rise d4" style="margin-top:34px">* 每个故事待核实，出处附在备注</p>
-  </div>
-  <div id="stories" style="position:absolute;left:450px;top:100px;right:56px;bottom:96px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:16px"></div>
-  <div class="folio"><i>↗</i>05 / 11</div>
-</section>
-
-<!-- ===================== 06 实拍影像 · 空间肌理 / 生活细节 ===================== -->
-<section class="slide">
-  <div class="pill">每条街上的上海故事</div>
-  <div style="position:absolute;left:72px;top:96px;right:72px;display:flex;justify-content:space-between;align-items:flex-end">
-    <div><div class="sec rise"><b>05</b><span>实拍影像 · 一</span></div><h2 class="h-l rise d1">空间肌理与生活细节</h2></div>
-    <div class="en rise d2" style="text-align:right">Texture · Daily Details</div>
-  </div>
-  <!-- 参考图 3：横向拼贴 + 黄圈 -->
-  <div class="rise d2" style="position:absolute;left:72px;right:72px;top:300px;height:380px;display:grid;grid-template-columns:1.25fr .8fr 1fr .8fr 1.15fr;gap:8px">
-    <div class="ph"><span class="no">01</span><span class="tag">路口 · 四条路交汇</span></div>
-    <div class="ph dark"><span class="no">02</span><span class="tag">路牌 · 东 / 中 / 西</span></div>
-    <div class="ph"><span class="no">03</span><span class="tag">老门牌</span><div class="ring" style="width:170px;height:170px;left:50%;top:50%;margin:-85px 0 0 -85px"></div></div>
-    <div class="ph dark"><span class="no">04</span><span class="tag">老店招牌</span></div>
-    <div class="ph"><span class="no">05</span><span class="tag">支路里的立面</span></div>
-  </div>
-  <div class="rise d3" style="position:absolute;left:72px;right:72px;top:712px;display:grid;grid-template-columns:repeat(4,1fr);gap:44px">
-    <div><div class="h-s">01 · 一个路口四条路</div><p class="p-s" style="margin-top:6px">站在路口能同时看到四个方向，小街区让人随时可以拐弯。</p></div>
-    <div><div class="h-s">02 · 路牌上的方向</div><p class="p-s" style="margin-top:6px">路名后的「东、中、西」和门牌范围，其实已经是导航。</p></div>
-    <div><div class="h-s">03 · 老门牌与铭牌</div><p class="p-s" style="margin-top:6px">保护建筑铭牌写着建造年份和原来的用途，一手证据。</p></div>
-    <div><div class="h-s">04–05 · 支路里的店</div><p class="p-s" style="margin-top:6px">文具店、五金店、小吃店，本地人的日常还在这里。</p></div>
-  </div>
-  <svg class="star" style="left:46%;top:278px" viewBox="0 0 40 40"><g stroke="#1C1B19" stroke-width="4.5" stroke-linecap="round"><path d="M20 3V37M3 20H37M8 8L32 32M32 8L8 32"/></g></svg>
-  <div class="folio"><i>↗</i>06 / 11</div>
-</section>
-
-<!-- ===================== 07 实拍影像 · 人的活动 / 现存问题 ===================== -->
+<!-- ===================== 04 发现：热闹和冷清 ===================== -->
 <section class="slide" style="background:var(--ink)">
   <div class="pill light">每条街上的上海故事</div>
   <div class="on-ink" style="position:absolute;left:72px;top:96px">
-    <div class="sec rise"><b>06</b><span>实拍影像 · 二</span></div>
-    <h2 class="h-l rise d1">隔一个街区，<br>人少了十倍</h2>
+    <div class="sec rise"><b>03</b><span>发现 · 人的活动与现存问题</span></div>
+    <h2 class="h-l rise d1">一街之隔，<br>热闹和冷清</h2>
   </div>
   <div class="rise d2" style="position:absolute;left:72px;top:330px;width:700px;height:480px">
-    <div class="ph dark r" style="width:100%;height:100%"><span class="tag">南京东路步行街 · 同一路口向西</span></div>
+    <div class="ph img r" style="width:100%;height:100%;background-image:url(photos/nj-night.jpg)"><span class="tag">南京东路 × 贵州路 · 步行街</span></div>
     <div style="position:absolute;left:24px;top:24px;background:var(--yellow);border-radius:14px;padding:14px 20px">
-      <div style="font-size:12px;letter-spacing:.14em">主街 · 每分钟经过</div>
-      <div class="num" style="font-size:52px;line-height:1.05">128<span style="font-size:18px"> 人</span></div>
+      <div style="font-size:12px;letter-spacing:.14em">主街</div>
+      <div class="serif" style="font-size:34px;font-weight:900;line-height:1.2">人挤人</div>
     </div>
   </div>
   <div class="rise d3" style="position:absolute;left:792px;top:330px;width:436px;height:480px">
-    <div class="ph r" style="width:100%;height:100%"><span class="tag">九江路 · 同一路口向南</span><div class="ring" style="width:200px;height:200px;left:110px;top:150px"></div></div>
+    <div class="ph img r" style="width:100%;height:100%;background-image:url(photos/jj-xizang.jpg)"><span class="tag">九江路 × 西藏中路</span><div class="ring" style="width:180px;height:180px;left:40px;top:250px"></div></div>
     <div style="position:absolute;left:24px;top:24px;background:var(--blue);border-radius:14px;padding:14px 20px">
-      <div style="font-size:12px;letter-spacing:.14em">支路 · 每分钟经过</div>
-      <div class="num" style="font-size:52px;line-height:1.05">11<span style="font-size:18px"> 人</span></div>
+      <div style="font-size:12px;letter-spacing:.14em">隔一个街区</div>
+      <div class="serif" style="font-size:34px;font-weight:900;line-height:1.2">没几个人</div>
     </div>
   </div>
   <div class="on-ink rise d3" style="position:absolute;left:1260px;top:330px;width:270px">
-    <div class="h-s" style="margin-bottom:18px">现场看到的问题</div>
-    <div style="display:flex;flex-direction:column;gap:20px">
-      <div><div class="num" style="color:var(--yellow);font-size:20px">01</div><p class="p-s">游客低头看导航，不看路牌，也不知道路名的规律。</p></div>
-      <div><div class="num" style="color:var(--yellow);font-size:20px">02</div><p class="p-s">人全挤在主街，支路里的老店和老楼没人看。</p></div>
-      <div><div class="num" style="color:var(--yellow);font-size:20px">03</div><p class="p-s">街道故事只写在少数铭牌上，路过的人读不到。</p></div>
+    <div class="h-s" style="margin-bottom:18px">现场看到的</div>
+    <div style="display:flex;flex-direction:column;gap:22px">
+      <div><div class="num" style="color:var(--yellow);font-size:20px">01</div><p class="p-s">人都在南京东路步行街上，拍霓虹、逛商场、去外滩。</p></div>
+      <div><div class="num" style="color:var(--yellow);font-size:20px">02</div><p class="p-s">拐进九江路、汉口路，行人一下子少了很多。</p></div>
+      <div><div class="num" style="color:var(--yellow);font-size:20px">03</div><p class="p-s">支路上的老楼、老店，几乎没人停下来看。</p></div>
     </div>
-    <p class="todo" style="margin-top:28px">* 人数为示例，替换为实测数据</p>
   </div>
-  <div class="folio on-ink"><i>↗</i>07 / 11</div>
+  <div class="folio on-ink"><i>↗</i>04 / 12</div>
 </section>
 
-<!-- ===================== 08 观察笔记 ===================== -->
+<!-- ===================== 05 支路里有什么 ===================== -->
+<section class="slide">
+  <div class="pill">每条街上的上海故事</div>
+  <div style="position:absolute;left:72px;top:96px;right:72px;display:flex;justify-content:space-between;align-items:flex-end">
+    <div><div class="sec rise"><b>04</b><span>发现 · 空间肌理与生活细节</span></div><h2 class="h-l rise d1">支路里藏着什么</h2></div>
+    <div class="en rise d2" style="text-align:right">Texture · Daily Details</div>
+  </div>
+  <div class="rise d2" style="position:absolute;left:72px;right:72px;top:300px;height:380px;display:grid;grid-template-columns:1.15fr .8fr 1.2fr .95fr 1fr;gap:8px">
+    <div class="ph img" style="background-image:url(photos/jj-yangzi.jpg)"><span class="no">01</span><span class="tag">九江路 · 扬子饭店</span></div>
+    <div class="ph img" style="background-image:url(photos/hk-shenbao.jpg)"><span class="no">02</span><span class="tag">汉口路 · 申报馆</span><div class="ring" style="width:150px;height:150px;left:50%;top:50%;margin:-75px 0 0 -75px"></div></div>
+    <div class="ph img" style="background-image:url(photos/bj-hardware.jpg)"><span class="no">03</span><span class="tag">北京东路 · 五金店</span></div>
+    <div class="ph img" style="background-image:url(photos/ya-gongwutai.jpg)"><span class="no">04</span><span class="tag">延安东路 · 共舞台</span></div>
+    <div class="ph img" style="background-image:url(photos/fz-street.jpg)"><span class="no">05</span><span class="tag">福州路</span></div>
+  </div>
+  <div class="rise d3" style="position:absolute;left:72px;right:72px;top:712px;display:grid;grid-template-columns:repeat(4,1fr);gap:44px">
+    <div><div class="h-s">老楼还在</div><p class="p-s" style="margin-top:6px">扬子饭店、申报馆这样的老楼就在支路边，楼下是便利店和小饭馆。</p></div>
+    <div><div class="h-s">老行当还在</div><p class="p-s" style="margin-top:6px">北京东路一排五金店，店门口堆着零件，老板在门口招呼客人。</p></div>
+    <div><div class="h-s">本地人还在</div><p class="p-s" style="margin-top:6px">支路上走的多是上班、买东西的本地人，游客很少拐进来。</p></div>
+    <div><div class="h-s">但没人讲</div><p class="p-s" style="margin-top:6px">除了少数建筑铭牌，路上几乎没有东西告诉我们这里发生过什么。</p></div>
+  </div>
+  <svg class="star" style="left:600px;top:140px" viewBox="0 0 40 40"><g stroke="#1C1B19" stroke-width="4.5" stroke-linecap="round"><path d="M20 3V37M3 20H37M8 8L32 32M32 8L8 32"/></g></svg>
+  <div class="folio"><i>↗</i>05 / 12</div>
+</section>
+
+<!-- ===================== 06 从繁花出发 ===================== -->
+<section class="slide">
+  <div class="pill">每条街上的上海故事</div>
+  <div class="ph img rise" style="position:absolute;left:0;top:0;bottom:0;width:700px;background-image:url(photos/hh-neon.jpg)"><span class="tag" style="left:56px;bottom:40px">黄河路 · 夜</span></div>
+  <div class="rise d1" style="position:absolute;left:560px;top:150px;width:240px;height:240px;border-radius:50%;background:var(--yellow);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+    <div class="num" style="font-size:64px;line-height:1">1993</div>
+    <div style="font-size:14px;margin-top:8px;letter-spacing:.06em">黄河路开街<br>做美食街</div>
+  </div>
+  <div style="position:absolute;left:860px;top:110px;width:660px">
+    <div class="sec rise"><b>05</b><span>转折 · 从一部剧出发</span></div>
+    <h2 class="h-l rise d1">《繁花》让我们<br>好奇起来</h2>
+    <div class="rise d2" style="margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div style="background:var(--ink);color:var(--paper);border-radius:18px;padding:24px 26px">
+        <div style="font-size:12px;letter-spacing:.2em;opacity:.6">剧里</div>
+        <p style="margin-top:10px;font-size:15px;line-height:1.7">宝总在黄河路的至真园谈生意，满街霓虹招牌。剧里那条黄河路，是在车墩影视基地按原样搭的景。</p>
+      </div>
+      <div style="background:var(--blue);border-radius:18px;padding:24px 26px">
+        <div style="font-size:12px;letter-spacing:.2em;opacity:.6">真实</div>
+        <p style="margin-top:10px;font-size:15px;line-height:1.7">1993 年黄河路开街做美食街，开街时有 30 多家饭店。路口的苔圣园被认为是至真园的原型。</p>
+      </div>
+    </div>
+    <div class="rise d3" style="margin-top:28px;border-left:3px solid var(--yellow);padding-left:20px">
+      <p class="serif" style="font-size:24px;font-weight:700;line-height:1.55">剧情是虚构的，可那段生活是真的。我们走过的每条街，是不是也藏着普通人真实的故事？</p>
+    </div>
+    <p class="todo rise d4" style="margin-top:22px">来源：央视新闻《他们，“拼”出〈繁花〉黄河路》；澎湃新闻《〈繁花〉后的黄河路》</p>
+  </div>
+  <div class="folio" style="left:740px"><i>↗</i>06 / 12</div>
+</section>
+
+<!-- ===================== 07 一街一故事 · 东西向 ===================== -->
+<section class="slide">
+  <div class="pill">每条街上的上海故事</div>
+  <div style="position:absolute;left:72px;top:96px;right:72px;display:flex;justify-content:space-between;align-items:flex-end">
+    <div><div class="sec rise"><b>06</b><span>一街一故事 · 东西向的路</span></div><h2 class="h-l rise d1">大马路到五金街</h2></div>
+    <p class="p-s rise d2" style="width:440px;text-align:right">老上海人把南京路到福州路依次叫作大马路到四马路。<br>每个故事都查到了出处。</p>
+  </div>
+  <div class="storygrid" data-group="ew" style="position:absolute;left:72px;right:72px;top:290px;bottom:84px;display:grid;grid-template-columns:repeat(5,1fr);gap:16px"></div>
+  <div class="folio" style="bottom:28px"><i>↗</i>07 / 12</div>
+</section>
+
+<!-- ===================== 08 一街一故事 · 南北向与外滩 ===================== -->
+<section class="slide" style="background:var(--paper-2)">
+  <div class="pill">每条街上的上海故事</div>
+  <div style="position:absolute;left:72px;top:96px;right:72px;display:flex;justify-content:space-between;align-items:flex-end">
+    <div><div class="sec rise"><b>07</b><span>一街一故事 · 南北向的路与外滩</span></div><h2 class="h-l rise d1">一条河，一堵墙</h2></div>
+    <p class="p-s rise d2" style="width:420px;text-align:right">看戏、看报、谈恋爱，<br>讲的都是普通人花得起、够得着的日常。</p>
+  </div>
+  <div class="storygrid" data-group="ns" style="position:absolute;left:72px;right:72px;top:290px;bottom:84px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px"></div>
+  <div class="folio" style="bottom:28px"><i>↗</i>08 / 12</div>
+</section>
+
+<!-- ===================== 09 漫游笔记 ===================== -->
 <section class="slide">
   <div style="position:absolute;left:0;top:0;bottom:0;width:80px;background:var(--blue)"></div>
   <div class="pill">每条街上的上海故事</div>
   <div class="rise" style="position:absolute;left:80px;top:104px;right:72px;bottom:72px;border-radius:0 24px 24px 0;background:var(--ink)"></div>
   <div class="on-ink" style="position:absolute;left:150px;top:160px;width:560px">
-    <div class="sec rise"><b>07</b><span>观察笔记</span></div>
-    <h2 class="h-l rise d1">路边听来的话</h2>
+    <div class="sec rise"><b>08</b><span>观察笔记</span></div>
+    <h2 class="h-l rise d1">我们其实<br>也只是路过</h2>
     <div class="rise d2" style="margin-top:38px;display:flex;flex-direction:column;gap:20px">
       <div style="border-left:3px solid var(--yellow);padding-left:20px">
-        <p class="serif" style="font-size:22px;line-height:1.55;color:var(--paper)">“我就跟着导航走，根本没看路牌叫什么。”</p>
-        <p class="p-s" style="margin-top:6px">外地游客 · 20 多岁 · 南京东路 14:20</p>
+        <p class="serif" style="font-size:21px;line-height:1.55;color:var(--paper)">“南京东路来过好几次，但每次都只顾着拍霓虹和逛店。”</p>
       </div>
       <div style="border-left:3px solid var(--blue);padding-left:20px">
-        <p class="serif" style="font-size:22px;line-height:1.55;color:var(--paper)">“以前我们谈朋友，就在外滩那堵墙边站着。”</p>
-        <p class="p-s" style="margin-top:6px">本地居民 · 60 多岁 · 外滩 17:05</p>
+        <p class="serif" style="font-size:21px;line-height:1.55;color:var(--paper)">“拐进九江路，人一下子少了，老楼反而看得更清楚。”</p>
       </div>
       <div style="border-left:3px solid rgba(239,234,224,.4);padding-left:20px">
-        <p class="serif" style="font-size:22px;line-height:1.55;color:var(--paper)">“四马路？没听过，我们只知道步行街。”</p>
-        <p class="p-s" style="margin-top:6px">游客 · 一家三口 · 福州路 15:40</p>
+        <p class="serif" style="font-size:21px;line-height:1.55;color:var(--paper)">“这些故事都是回去查资料才知道的，走在路上时完全不知道。”</p>
       </div>
     </div>
-    <p class="todo rise d3" style="margin-top:24px">* 引语为占位，替换为真实采访记录</p>
   </div>
   <div class="rise d2" style="position:absolute;left:790px;top:160px;width:660px;border-radius:20px;background:var(--paper);padding:34px 38px">
-    <div style="display:flex;justify-content:space-between;align-items:baseline">
-      <div class="h-s">人流计数 · 每分钟经过人数</div><span class="todo">示例数据</span>
-    </div>
-    <div id="bars" style="margin-top:28px;display:flex;flex-direction:column;gap:18px"></div>
-    <div style="margin-top:30px;display:flex;gap:22px;font-size:13px;align-items:center">
-      <span style="display:flex;align-items:center;gap:8px"><i style="width:14px;height:14px;border-radius:4px;background:var(--ink)"></i>下午 14:00</span>
-      <span style="display:flex;align-items:center;gap:8px"><i style="width:14px;height:14px;border-radius:4px;background:var(--blue-2)"></i>上午 10:00</span>
-    </div>
-    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:var(--yellow)">
-      <div class="h-s" style="font-size:15px">读图</div>
-      <p class="p-s" style="margin-top:4px;color:var(--ink)">这里写一句结论：主街和支路的差距在下午最大，支路全天都安静。</p>
+    <div class="h-s">同一条路，走之前和查完以后</div>
+    <div id="compare" style="margin-top:22px"></div>
+    <div style="margin-top:24px;padding:18px 20px;border-radius:14px;background:var(--yellow)">
+      <div class="h-s" style="font-size:15px">我们的发现</div>
+      <p class="p-s" style="margin-top:4px;color:var(--ink)">故事一直都在路上，只是没有人、也没有东西把它讲给路过的人听。</p>
     </div>
   </div>
-  <div class="folio" style="left:150px;bottom:18px"><i>↗</i>08 / 11</div>
+  <div class="folio" style="left:150px;bottom:18px"><i>↗</i>09 / 12</div>
 </section>
 
-<!-- ===================== 09 智能介入机会 ===================== -->
-<section class="slide">
-  <div class="pill">每条街上的上海故事</div>
-  <div style="position:absolute;left:72px;top:110px;width:420px">
-    <div class="sec rise"><b>08</b><span>智能介入机会</span></div>
-    <h2 class="h-l rise d1">在哪里<br>帮人<span class="hl">拐个弯</span></h2>
-    <p class="p rise d2" style="margin-top:26px">智能不用炫技，只做两件事：帮人认路，帮人读到街上的故事。我们在现场找到四个可以下手的位置。</p>
-    <div class="ph r rise d3" style="margin-top:36px;width:100%;height:280px"><span class="tag">路口 · 游客停下看手机</span><div class="ring" style="width:120px;height:120px;left:150px;top:70px"></div></div>
-  </div>
-  <div id="opps" style="position:absolute;left:560px;top:110px;right:72px;bottom:110px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:18px"></div>
-    <div class="folio"><i>↗</i>09 / 11</div>
-</section>
-
-<!-- ===================== 10 初步思考 ===================== -->
+<!-- ===================== 10 研究问题与智能介入机会 ===================== -->
 <section class="slide">
   <div style="position:absolute;left:0;top:0;bottom:0;width:520px;background:var(--ink)"></div>
-  <div style="position:absolute;right:0;top:0;bottom:0;width:300px;background:var(--blue)"></div>
   <div class="pill">每条街上的上海故事</div>
   <div class="on-ink" style="position:absolute;left:72px;top:110px;width:390px">
-    <div class="sec rise"><b>09</b><span>初步思考</span></div>
-    <h2 class="h-l rise d1">研究问题</h2>
-    <p class="serif rise d2" style="margin-top:34px;font-size:27px;font-weight:700;line-height:1.6;color:var(--paper)">如何用路名和街道故事，把游客从拥挤的主街引进支路，让他们一边认路、一边读懂普通上海人的日常？</p>
-    <p class="todo rise d3" style="margin-top:30px">* 调研后按数据修改问题表述</p>
-  </div>
-  <div style="position:absolute;left:580px;top:110px;width:580px">
-    <div class="h-s rise" style="letter-spacing:.06em">可能设计的对象范围</div>
-    <div class="rise d1" style="margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:14px">
-      <div style="background:var(--yellow);border-radius:16px;padding:20px 22px"><div class="h-s">路口故事卡</div><p class="p-s" style="margin-top:6px;color:var(--ink)">走到路口，两条路的故事一起解锁。</p></div>
-      <div style="background:var(--paper-2);border-radius:16px;padding:20px 22px"><div class="h-s">路牌扫一扫</div><p class="p-s" style="margin-top:6px">扫路牌，看方向和这条路的老名字。</p></div>
-      <div style="background:var(--ink);color:var(--paper);border-radius:16px;padding:20px 22px"><div class="h-s">路口盲盒漫游</div><p class="p-s" style="margin-top:6px;color:rgba(239,234,224,.72)">抽签决定拐向哪里，避开人多的主街。</p></div>
-      <div style="background:var(--blue);border-radius:16px;padding:20px 22px"><div class="h-s">纸质漫游地图</div><p class="p-s" style="margin-top:6px">不用手机也能用的低成本版本。</p></div>
-    </div>
-    <div class="h-s rise d2" style="margin-top:46px;letter-spacing:.06em">下一步</div>
-    <div class="rise d3" style="margin-top:22px;position:relative;padding-left:4px">
-      <div style="position:absolute;left:20px;top:10px;bottom:10px;width:1.5px;background:var(--ink)"></div>
-      <div style="display:flex;flex-direction:column;gap:22px">
-        <div style="display:flex;gap:20px;align-items:flex-start"><span style="flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-size:13px;position:relative">✓</span><div><div class="h-s" style="font-size:16px">阶段一 · 补充调研</div><p class="p-s">补拍上午时段，核实每个故事的出处。</p></div></div>
-        <div style="display:flex;gap:20px;align-items:flex-start"><span style="flex:none;width:34px;height:34px;border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--ink);display:grid;place-items:center;font-size:13px;position:relative">2</span><div><div class="h-s" style="font-size:16px">阶段二 · 设计定位</div><p class="p-s">选定一个对象，画出用户的漫游流程。</p></div></div>
-        <div style="display:flex;gap:20px;align-items:flex-start"><span style="flex:none;width:34px;height:34px;border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--ink);display:grid;place-items:center;font-size:13px;position:relative">3</span><div><div class="h-s" style="font-size:16px">阶段三 · 原型测试</div><p class="p-s">回到现场，请游客试用并记录反馈。</p></div></div>
-      </div>
+    <div class="sec rise"><b>09</b><span>研究问题</span></div>
+    <h2 class="h-l rise d1">不只是路过</h2>
+    <p class="serif rise d2" style="margin-top:34px;font-size:26px;font-weight:700;line-height:1.6;color:var(--paper)">怎样让 citywalk 的人走到一条路时，能顺手知道这条路上普通人的故事，并愿意从主街拐进支路慢慢走？</p>
+    <div class="rise d3" style="margin-top:34px;display:flex;gap:10px;flex-wrap:wrap">
+      <span class="chip" style="border-color:rgba(239,234,224,.5);color:var(--paper)">上海的细节：街道故事</span>
+      <span class="chip" style="border-color:rgba(239,234,224,.5);color:var(--paper)">智能：帮人读到故事</span>
+      <span class="chip" style="border-color:rgba(239,234,224,.5);color:var(--paper)">漫生活：拐进支路</span>
     </div>
   </div>
-  <div class="ph r rise d2" style="position:absolute;right:56px;top:300px;width:330px;height:430px;border-radius:20px;box-shadow:0 0 0 14px var(--yellow)"><span class="tag">外滩 · 傍晚</span></div>
-  <svg style="position:absolute;right:96px;top:330px" width="34" height="34" viewBox="0 0 44 44" fill="#EFEAE0"><rect width="19" height="19" rx="3"/><rect x="25" width="19" height="19" rx="3"/><rect y="25" width="19" height="19" rx="3"/><circle cx="34.5" cy="34.5" r="9.5"/></svg>
-  <div class="folio on-ink"><i>↗</i>10 / 11</div>
+  <div style="position:absolute;left:580px;top:110px;right:72px">
+    <div class="sec rise"><b>10</b><span>智能介入机会</span></div>
+  </div>
+  <div id="opps" style="position:absolute;left:580px;top:170px;right:72px;bottom:110px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:18px"></div>
+  <div class="folio on-ink"><i>↗</i>10 / 12</div>
 </section>
 
-<!-- ===================== 11 结尾 ===================== -->
+<!-- ===================== 11 设计方向 ===================== -->
+<section class="slide">
+  <div class="pill">每条街上的上海故事</div>
+  <div style="position:absolute;left:72px;top:96px;right:72px;display:flex;justify-content:space-between;align-items:flex-end">
+    <div><div class="sec rise"><b>11</b><span>可能的设计方向</span></div><h2 class="h-l rise d1">把故事交给<span class="hl">路过的人</span></h2></div>
+    <p class="p-s rise d2" style="width:420px;text-align:right">三个方向都用手机就能完成，不用额外装设备。<br>下一步会选一个深入。</p>
+  </div>
+  <div id="dirs" style="position:absolute;left:72px;right:72px;top:290px;height:440px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px"></div>
+  <div class="rise d3" style="position:absolute;left:72px;right:72px;bottom:56px;display:flex;align-items:center;gap:18px;font-size:14px">
+    <span class="h-s" style="font-size:15px;margin-right:6px">下一步</span>
+    <span class="chip fill">① 补拍白天和周末的人流</span><span style="opacity:.4">—</span>
+    <span class="chip">② 选定一个方向，画出漫游流程</span><span style="opacity:.4">—</span>
+    <span class="chip">③ 做出原型，回到街上请人试用</span>
+  </div>
+</section>
+
+<!-- ===================== 12 资料来源 · 结尾 ===================== -->
 <section class="slide" style="background:var(--ink)">
-  <!-- 石库门拱券线（参考图 2） -->
-  <svg class="rise" style="position:absolute;right:120px;top:120px" width="560" height="680" viewBox="0 0 560 680" fill="none" stroke="#E9E271" stroke-width="2">
+  <svg class="rise" style="position:absolute;left:520px;top:300px;opacity:.9" width="300" height="600" viewBox="0 0 560 680" fill="none" stroke="#E9E271" stroke-width="2.5">
     <path d="M40 680V250A240 240 0 0 1 520 250V680"/>
-    <path d="M80 680V258A200 200 0 0 1 480 258V680" stroke="rgba(239,234,224,.55)"/>
-    <path d="M120 680V266A160 160 0 0 1 440 266V680" stroke="rgba(239,234,224,.35)"/>
-    <path d="M160 680V274A120 120 0 0 1 400 274V680" stroke="rgba(239,234,224,.2)"/>
-    <path d="M200 680V282A80 80 0 0 1 360 282V680" stroke="#C6DAEA"/>
+    <path d="M100 680V262A180 180 0 0 1 460 262V680" stroke="rgba(239,234,224,.4)"/>
+    <path d="M160 680V274A120 120 0 0 1 400 274V680" stroke="#C6DAEA"/>
   </svg>
-  <div class="on-ink" style="position:absolute;left:120px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center">
+  <div class="on-ink" style="position:absolute;left:100px;top:0;bottom:0;width:520px;display:flex;flex-direction:column;justify-content:center">
     <div class="en rise">Thank You · Q&amp;A</div>
-    <h2 class="h-xl rise d1" style="margin-top:22px;font-size:120px;color:var(--paper)">谢谢聆听</h2>
+    <h2 class="h-xl rise d1" style="margin-top:22px;font-size:112px;color:var(--paper)">谢谢聆听</h2>
     <p class="rise d2" style="margin-top:30px;font-size:22px;letter-spacing:.08em;color:rgba(239,234,224,.75)">下一次路过，记得拐个弯。</p>
     <div class="rise d3" style="margin-top:56px;display:flex;gap:12px">
       <span class="chip y" style="color:var(--ink)">组员 A</span><span class="chip b" style="color:var(--ink)">组员 B</span><span class="chip" style="border-color:rgba(239,234,224,.5);color:var(--paper)">2026.12.09</span>
     </div>
   </div>
-  <div class="gridtile" style="left:640px;bottom:90px"></div>
+  <div class="rise d2" style="position:absolute;right:56px;top:56px;bottom:56px;width:640px;border-radius:22px;background:var(--paper);padding:34px 38px;overflow:hidden">
+    <div class="h-s">资料来源</div>
+    <ol id="refs" style="margin-top:14px;padding-left:18px;font-size:11.5px;line-height:1.62;color:var(--ink-2)"></ol>
+    <div class="h-s" style="margin-top:16px;font-size:15px">图片来源</div>
+    <p id="credits" style="margin-top:8px;font-size:11px;line-height:1.6;color:var(--ink-2)"></p>
+  </div>
 </section>
 
 </div></div>
 
-<div id="nav"><button id="prev" aria-label="上一页">←</button><span id="count">1 / 11</span><button id="next" aria-label="下一页">→</button><button id="fs" aria-label="全屏">⤢</button></div>
+<div id="nav"><button id="prev" aria-label="上一页">←</button><span id="count">1 / 12</span><button id="next" aria-label="下一页">→</button><button id="fs" aria-label="全屏">⤢</button></div>
 <div id="hint">← → 翻页 · F 全屏 · Ctrl+P 导出 PDF</div>
 
 <script>
-/* ---------- 数据：改这里就能改内容 ---------- */
-const EW = [ // 东西向，城市名（广东路是省名，作为例外）
+/* ================= 数据：改这里就能改内容 ================= */
+const EW = [
   {name:'北京东路',y:80},{name:'南京东路',y:170},{name:'九江路',y:255},{name:'汉口路',y:340},
-  {name:'福州路',y:425},{name:'广东路',y:510,exception:true},{name:'延安东路',y:620,wide:true}
+  {name:'福州路',y:425},{name:'广东路',y:510},{name:'延安东路',y:620,wide:true}
 ];
-const NS = [ // 南北向，省名
-  {name:'西藏中路',x:120,wide:true},{name:'浙江中路',x:225},{name:'福建中路',x:320},{name:'山东中路',x:415},
-  {name:'河南中路',x:510},{name:'江西中路',x:600},{name:'四川中路',x:690},{name:'中山东一路',x:800,bund:true}
+const NS = [
+  {name:'西藏中路',x:120,wide:true},{name:'云南中路',x:225},{name:'福建中路',x:320},{name:'山东中路',x:415},
+  {name:'河南中路',x:510},{name:'江西中路',x:600},{name:'四川中路',x:690},{name:'外滩',x:800,bund:true}
 ];
-const ROUTE = [ // [南北向下标, 东西向下标]
-  [0,1],[0,6],[1,6],[1,4],[3,4],[3,3],[5,3],[5,2],[5,1],[7,1],[7,0],[4,0]
-];
-const STOPS = [ // 路线节点，at 指向 ROUTE 的下标
-  {at:0, t:'13:30', name:'人民广场出发', note:'西藏中路 × 南京东路'},
-  {at:1, t:'13:50', name:'大世界', note:'几毛钱看一整天戏'},
-  {at:4, t:'14:40', name:'福州路文化街', note:'文具店、杏花楼'},
-  {at:5, t:'15:20', name:'望平街 × 申报馆', note:'一份报纸怎么到你手里'},
-  {at:7, t:'15:50', name:'中央商场', note:'九江路淘旧货'},
-  {at:9, t:'17:00', name:'外滩情人墙', note:'傍晚情侣最多'},
-  {at:11,t:'17:40', name:'北京东路五金街', note:'自己装收音机的年代'}
+const ROUTE = [[0,1],[0,6],[2,6],[2,4],[3,4],[3,3],[5,3],[5,2],[6,2],[6,1],[7,1],[7,0],[4,0]];
+const STOPS = [
+  {at:0, name:'南京东路 · 大新公司', note:'今天的市百一店'},
+  {at:1, name:'大世界', note:'西藏南路 × 延安东路'},
+  {at:2, name:'延安东路', note:'脚下原来是洋泾浜'},
+  {at:4, name:'福州路 · 杏花楼', note:'旧称四马路'},
+  {at:5, name:'望平街 × 申报馆', note:'山东中路 × 汉口路'},
+  {at:8, name:'九江路 · 中央商场', note:'九江路 × 四川中路'},
+  {at:10,name:'外滩 · 防汛墙', note:'从前的“情人墙”'},
+  {at:12,name:'北京东路 · 五金街', note:'终点'}
 ];
 const STORIES = [
-  {road:'南京东路',dir:'东西',old:'大马路',text:'外地人来上海出差，都要在这里给亲戚带大白兔和糕点。',hot:true},
-  {road:'九江路',dir:'东西',old:'二马路',text:'中央商场里淘旧货、小五金，老百姓的“百宝箱”。'},
-  {road:'汉口路',dir:'东西',old:'三马路',text:'申报馆在这里，老上海人每天的新闻从这里印出来。'},
-  {road:'福州路',dir:'东西',old:'四马路',text:'买钢笔、画材都来文化街；中秋前杏花楼门口排长队。'},
-  {road:'延安东路',dir:'东西',old:'洋泾浜',text:'脚下原来是一条河，“洋泾浜英语”的名字从这里来。',hot:true},
-  {road:'北京东路',dir:'东西',old:'五金街',text:'年轻人来这里买零件，回家自己装半导体收音机。'},
-  {road:'西藏中路',dir:'南北',old:'大世界',text:'“不到大世界，枉来上海滩”，几毛钱能看一整天戏。'},
-  {road:'山东中路',dir:'南北',old:'望平街',text:'天不亮报贩就挤在这里领报，再跑遍全城叫卖。'},
-  {road:'外滩',dir:'南北',old:'情人墙',text:'家里挤没地方约会，情侣沿防汛墙一对挨一对站着。',hot:true}
+  {g:'ew',road:'南京东路',old:'大马路',img:'nj-dixin.jpg',year:'1936',
+   text:'大新公司开业，装了国内第一部商场自动扶梯。专程来坐扶梯的人太多，只好卖票限流。',src:'澎湃新闻《申城往事｜大新公司坐自动扶梯》；上观新闻'},
+  {g:'ew',road:'九江路',old:'二马路',img:'jj-zhongyang.jpg',year:'1945',
+   text:'抗战胜利后，中央商场靠卖美军剩余物资起家，后来成了上海人淘便宜零件、日用品的地方。',src:'澎湃新闻《起源于摆地摊的中央商场》；看看新闻'},
+  {g:'ew',road:'汉口路',old:'三马路',img:'hk-shenbao.jpg',year:'77 年',
+   text:'《申报》从 1872 年出到 1949 年，一共 77 年。1918 年，五层的申报大楼在汉口路 309 号落成。',src:'澎湃新闻《上海故事：图说申报馆》；人民网'},
+  {g:'ew',road:'福州路',old:'四马路',img:'fz-street.jpg',year:'≈300 家',
+   text:'抗战前这条街上有约 300 家书店。今天中秋前，杏花楼门口还有人排队买月饼，不少是年轻人买给长辈。',src:'黄浦区政府《福州路文化街》；东方网（2026.09）'},
+  {g:'ew',road:'北京东路',old:'五金街',kw:true,img:'bj-hardware.jpg',year:'1960s',
+   text:'五金一条街热闹了几十年。六十年代起，小青年到附近淘二极管、三极管，回家自己装收音机。',src:'复旦发展研究院（转载《解放周一》）'},
+  {g:'ns',road:'延安东路',old:'洋泾浜',kw:true,img:'ya-1990s.jpg',year:'1914',
+   text:'这条路原来是一条河，叫洋泾浜，隔开英法租界。1914 年动工填平，修成爱多亚路，1950 年改名延安东路。',src:'新民晚报《洋泾浜的前世今生》；澎湃新闻（上海通志馆）'},
+  {g:'ns',road:'西藏南路',old:'大世界',kw:true,img:'ya-dashijie.jpg',year:'1917',
+   text:'大世界开业，两角大洋就能玩到半夜，看戏、照哈哈镜，普通人也玩得起。“不到大世界，枉来大上海。”',src:'澎湃新闻《大世界：现代中国一百年的见证者》；文汇报'},
+  {g:'ns',road:'山东中路',old:'望平街',img:'sd-wangping.jpg',year:'凌晨 5 点',
+   text:'北段旧称望平街，报馆扎堆。每天凌晨五点左右，报贩从报馆抱出成捆报纸，转给报童去全城叫卖。',src:'人民网（解放日报）《报馆云集望平街》；澎湃新闻'},
+  {g:'ns',road:'外滩',old:'情人墙',kw:true,img:'bund-lovers1987.jpg',year:'1970s–80s',
+   text:'家里住得挤，没地方约会。年轻人晚上在外滩防汛墙边一对挨一对地谈恋爱，这段墙被叫作“情人墙”。',src:'光明日报《文摘报》《“情人墙”：外滩的爱情记忆》；上观新闻'}
 ];
-const COUNTS = [ // [地点, 下午, 上午]
-  ['南京东路步行街',128,62],['九江路',11,6],['汉口路',8,5],['福州路',23,12],['北京东路',15,9]
+const COMPARE = [
+  ['南京东路','步行街，霓虹好看','1936 年这里装了国内第一部商场扶梯'],
+  ['延安东路','一条很宽的马路','脚下原来是一条河，叫洋泾浜'],
+  ['福州路','有上海书城','抗战前有约 300 家书店'],
+  ['外滩','看陆家嘴的地方','防汛墙曾经是年轻人谈恋爱的“情人墙”']
 ];
 const OPPS = [
-  {k:'路口',title:'故事在路口解锁',pain:'游客走到路口就停下看手机',idea:'两条路交汇处，同时推送两条路的故事',style:'y'},
-  {k:'路牌',title:'会说话的路牌',pain:'路名里的方向规律没人知道',idea:'扫路牌，告诉你方向、老名字和一段往事',style:'ink'},
-  {k:'支路',title:'绕开人群的路线',pain:'主街挤爆，支路冷清',idea:'按实时人流，推荐人少一半的支路走法',style:'b'},
-  {k:'老店',title:'被看见的老店',pain:'老字号藏在支路里没人知道',idea:'在漫游地图上标出老店和它的故事',style:'p'}
+  {k:'路口',title:'故事在路口出现',pain:'走到路口只看导航，不知道两边的路有什么',idea:'走到路口，就推送两条路的故事',style:'y'},
+  {k:'支路',title:'把人引进支路',pain:'人都挤在主街，支路冷清',idea:'按故事排一条漫游路线，避开人最多的地方',style:'ink'},
+  {k:'老楼',title:'看见过去的样子',pain:'老楼就在眼前，却看不出它以前是什么',idea:'手机对着老楼，叠出这里的老照片',style:'b'},
+  {k:'老店',title:'老店被人找到',pain:'杏花楼、五金店藏在支路里',idea:'把老店和它的故事标在漫游地图上',style:'p'}
 ];
+const DIRS = [
+  {name:'路口盲盒',img:'nj-bund.jpg',tag:'南京东路 × 中山东一路',style:'y',
+   how:'每到一个路口抽一张卡，卡上是这条路的一个故事，加一个小任务，比如“去杏花楼门口看看有没有人在排队”。',
+   why:'用抽签的随机感，把人从主街带进支路。'},
+  {name:'AR 老照片',img:'ya-linjiang.jpg',tag:'延安东路以南的临江路口',style:'b',
+   how:'在路口举起手机，画面里叠出这里以前的样子，比如延安东路还是一条河的时候，再配 30 秒讲解。',
+   why:'不用读长文字，站在原地就能看到“以前”。'},
+  {name:'听街',img:'hk-metro.jpg',tag:'汉口路 × 西藏中路',style:'ink',
+   how:'走到哪条路，耳机里就自动讲哪条路的故事，一段一分钟，用上海话和普通话两种版本。',
+   why:'边走边听，不用一直低头看手机。'}
+];
+const REFS = [
+  '澎湃新闻《申城往事｜新年去哪里？大新公司坐自动扶梯》 thepaper.cn/newsDetail_forward_32301302',
+  '上观新闻《市百一店今起停业改造，聊聊大新公司到市百一店的故事》 shobserver.com/news/detail?id=56669',
+  '澎湃新闻《起源于摆地摊的中央商场》（原载《上海滩》2016 年第 3 期） thepaper.cn/newsDetail_forward_6467385',
+  '澎湃新闻《上海故事：图说申报馆》 m.thepaper.cn/newsDetail_forward_11573431',
+  '上海市黄浦区人民政府《福州路文化街》 shhuangpu.gov.cn',
+  '东方网《申城月饼迎中秋销售高峰，年轻人排队买给长辈》（2026.09.18） nw.eastday.com',
+  '复旦发展研究院（转载《解放周一》）《一家五金商店里收藏的“上海精明”》 fddi.fudan.edu.cn',
+  '新民晚报《阅读街区｜洋泾浜的前世今生》 xinmin.cn；澎湃新闻·上海通志馆《什么是“洋泾浜”》',
+  '澎湃新闻《上海大世界游乐场“重开”：现代中国一百年的见证者》 m.thepaper.cn/newsDetail_forward_1587526',
+  '人民网（解放日报）《上海新闻志：报馆云集望平街》 media.people.com.cn/n1/2017/1201/c40606-29678657.html',
+  '光明日报《文摘报》《“情人墙”：外滩的爱情记忆》（2013.09.21）；上观新闻《去外滩谈恋爱，难忘那堵“情人墙”》',
+  '央视新闻（新浪转载）《新闻透视：他们，“拼”出〈繁花〉黄河路》；澎湃新闻《〈繁花〉后的黄河路》'
+];
+const CREDITS = 'Wikimedia Commons（CC BY-SA）：Sandra Cohen-Rose &amp; Colin Rose（南京东路×西藏中路）、そらみみ（南京东路步行街两张）、Wishva de Silva（南京东路×外滩）、Aonami toNagoya（九江路×西藏中路）、Fayhoo（扬子饭店）、Kmchang28（汉口路×西藏中路）、Windmemories（大世界）、WQL（共舞台）、N509FZ（临江路口）。网络图片：澎湃新闻·同济大学北京东路街区城市研究团队（五金店）、新浪财经·林溪声（申报馆）、人民网·杨文全（中央商场）、太平洋摄影（福州路）、搜狐（黄河路）、澎湃新闻（90 年代延安东路）、百家号（望平街、1987 年外滩防汛墙）。全部图片已统一调色，仅用于课程汇报，不作商用。';
 
-/* ---------- 渲染：路网图 ---------- */
+/* ================= 渲染：路网图 ================= */
 const SVGNS='http://www.w3.org/2000/svg';
 function el(tag,attrs,parent,text){const n=document.createElementNS(SVGNS,tag);for(const k in attrs)n.setAttribute(k,attrs[k]);if(text!=null)n.textContent=text;parent&&parent.appendChild(n);return n}
 function drawMap(svg){
-  const route=svg.dataset.mode==='route';
-  const L=60,R=850,T=40,B=680, blue='#7FA7C9', ink='#1C1B19';
-  // 黄浦江
-  el('path',{d:`M${R+10} ${T-40}C${R+40} 200 ${R+20} 480 ${R+50} ${B+40}L900 ${B+40}L900 ${T-40}Z`,fill:route?'rgba(28,27,25,.08)':'#C6DAEA'},svg);
-  // 街区底色
-  if(!route){for(let i=0;i<NS.length-1;i++)for(let j=0;j<EW.length-1;j++){
-    if((i+j)%3===0)el('rect',{x:NS[i].x+8,y:EW[j].y+8,width:NS[i+1].x-NS[i].x-16,height:EW[j+1].y-EW[j].y-16,rx:6,fill:'rgba(233,226,113,.28)'},svg)}}
+  const L=60,R=850,T=40,B=680, blue='#5F8DB5', ink='#1C1B19', serif='Noto Serif SC,STZhongsong,serif';
+  el('path',{d:`M${R+10} ${T-40}C${R+40} 200 ${R+20} 480 ${R+50} ${B+40}L900 ${B+40}L900 ${T-40}Z`,fill:'rgba(28,27,25,.08)'},svg);
   EW.forEach(s=>{
-    el('line',{x1:L,y1:s.y,x2:R,y2:s.y,stroke:s.exception?'#B8A93A':ink,'stroke-width':s.wide?5:2.2,'stroke-dasharray':s.exception?'8 6':'', opacity:route?.55:1},svg);
-    if(!route){el('text',{x:NS[0].x-12,y:s.y-8,'text-anchor':'end','font-size':15,'font-family':'Noto Serif SC,STZhongsong,serif','font-weight':700,fill:ink},svg,s.name);
-      if(s.exception)el('text',{x:NS[0].x+12,y:s.y+22,'font-size':13,fill:'#8C7F1E','letter-spacing':1},svg,'例外：广东路是省名，却是东西向');}
+    el('line',{x1:L+40,y1:s.y,x2:R,y2:s.y,stroke:ink,'stroke-width':s.wide?5:2.2,opacity:.55},svg);
+    el('text',{x:NS[0].x-28,y:s.y+5,'text-anchor':'end','font-size':15,'font-family':serif,'font-weight':700,fill:ink},svg,s.name);
   });
   NS.forEach(s=>{
-    el('line',{x1:s.x,y1:T,x2:s.x,y2:B,stroke:s.bund?ink:blue,'stroke-width':s.wide||s.bund?5:2.6,opacity:route?.6:1},svg);
-    if(!route)el('text',{x:s.x,y:B+24,'text-anchor':'middle','font-size':14,'font-family':'Noto Serif SC,STZhongsong,serif','font-weight':700,fill:s.bund?ink:'#3E6E96'},svg,s.bund?'外滩':s.name.replace('中路',''));
+    el('line',{x1:s.x,y1:T,x2:s.x,y2:B,stroke:s.bund?ink:blue,'stroke-width':s.wide||s.bund?5:2.4,opacity:.6},svg);
+    el('text',{x:s.x,y:B+28,'text-anchor':'middle','font-size':14,'font-family':serif,'font-weight':700,fill:s.bund?ink:'#2F5C84'},svg,s.name.replace('中路',''));
   });
-  if(!route){
-    el('text',{x:870,y:360,'font-size':16,'font-family':'Noto Serif SC,serif','font-weight':700,fill:'#3E6E96','writing-mode':'tb','letter-spacing':6},svg,'黄浦江');
-    const g=el('g',{transform:'translate(700,24)'},svg);
-    el('text',{x:0,y:0,'font-size':12,fill:'#8A857B','letter-spacing':2},g,'示意图 · 不按比例');
-    return;
-  }
-  const pts=ROUTE.map(([i,j])=>[NS[i].x,EW[j].y]);
-  el('polyline',{points:pts.map(p=>p.join(',')).join(' '),fill:'none',stroke:'#E9E271','stroke-width':16,'stroke-linecap':'round','stroke-linejoin':'round'},svg);
-  el('polyline',{points:pts.map(p=>p.join(',')).join(' '),fill:'none',stroke:ink,'stroke-width':2,'stroke-dasharray':'2 8','stroke-linecap':'round'},svg);
+  el('text',{x:868,y:380,'font-size':16,'font-family':serif,'font-weight':700,fill:ink,'writing-mode':'tb','letter-spacing':6,opacity:.6},svg,'黄浦江');
+  const pts=ROUTE.map(([i,j])=>[NS[i].x,EW[j].y]), line=pts.map(p=>p.join(',')).join(' ');
+  el('polyline',{points:line,fill:'none',stroke:'#E9E271','stroke-width':16,'stroke-linecap':'round','stroke-linejoin':'round'},svg);
+  el('polyline',{points:line,fill:'none',stroke:ink,'stroke-width':2,'stroke-dasharray':'2 8','stroke-linecap':'round'},svg);
   STOPS.forEach((s,k)=>{const [x,y]=pts[s.at];
     el('circle',{cx:x,cy:y,r:19,fill:ink},svg);
     el('text',{x,y:y+6,'text-anchor':'middle','font-size':17,'font-weight':700,fill:'#EFEAE0','font-family':'Inter,Arial'},svg,k+1);
   });
-  el('text',{x:865,y:400,'font-size':16,'font-family':'Noto Serif SC,serif','font-weight':700,fill:ink,'writing-mode':'tb','letter-spacing':6,opacity:.6},svg,'黄浦江');
 }
 document.querySelectorAll('.streetmap').forEach(drawMap);
 
-/* ---------- 渲染：节点、故事卡、柱状图、机会卡 ---------- */
-document.getElementById('stops').innerHTML=STOPS.map((s,k)=>`
-  <li style="display:flex;gap:16px;padding-bottom:18px;position:relative">
-    <span style="flex:none;width:30px;height:30px;border-radius:50%;background:${k===5?'var(--yellow)':'var(--ink)'};color:${k===5?'var(--ink)':'var(--paper)'};display:grid;place-items:center;font-size:13px;font-weight:700;z-index:1">${k+1}</span>
+/* ================= 渲染：各页内容 ================= */
+const $=id=>document.getElementById(id);
+$('stops').innerHTML=STOPS.map((s,k)=>`
+  <li style="display:flex;gap:16px;padding-bottom:15px;position:relative">
+    <span style="flex:none;width:30px;height:30px;border-radius:50%;background:${k===6?'var(--yellow)':'var(--ink)'};color:${k===6?'var(--ink)':'var(--paper)'};display:grid;place-items:center;font-size:13px;font-weight:700;z-index:1">${k+1}</span>
     ${k<STOPS.length-1?'<i style="position:absolute;left:14.5px;top:30px;bottom:0;width:1.2px;background:var(--line)"></i>':''}
-    <div><div style="font-size:12px;letter-spacing:.14em;color:var(--mute)">${s.t}</div>
-    <div class="h-s" style="font-size:16px">${s.name}</div><div class="p-s" style="line-height:1.5">${s.note}</div></div>
+    <div><div class="h-s" style="font-size:16px">${s.name}</div><div class="p-s" style="line-height:1.5">${s.note}</div></div>
   </li>`).join('');
 
-document.getElementById('stories').innerHTML=STORIES.map((s,k)=>{
-  const bg=s.hot?'var(--yellow)':s.dir==='南北'?'var(--blue)':'var(--ink)';
-  const dark=!s.hot&&s.dir==='东西';
-  return `<article class="rise d${k%4+1}" style="background:${bg};color:${dark?'var(--paper)':'var(--ink)'};border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden">
-    <div style="display:flex;justify-content:space-between;align-items:center">
-      <span style="font-size:12px;letter-spacing:.16em;opacity:.7">${s.dir}向 · 旧称「${s.old}」</span>
-      <span class="num" style="font-size:16px;opacity:.6">${String(k+1).padStart(2,'0')}</span>
+document.querySelectorAll('.storygrid').forEach(grid=>{
+  const list=STORIES.filter(s=>s.g===grid.dataset.group);
+  grid.innerHTML=list.map((s,k)=>`
+  <article class="rise d${k%4+1}" style="background:${k%2?'var(--ink)':'#F7F3EB'};color:${k%2?'var(--paper)':'var(--ink)'};border-radius:18px;overflow:hidden;display:flex;flex-direction:column">
+    <div class="ph img" style="height:${list.length>4?270:280}px;flex:none;background-image:url(photos/${s.img})">
+      <span style="position:absolute;right:12px;top:12px;background:var(--yellow);color:var(--ink);border-radius:12px;padding:3px 10px;font-size:13px;font-weight:700" class="num">${s.year}</span>
     </div>
-    <div><div class="serif" style="font-size:30px;font-weight:900;letter-spacing:.04em">${s.road}</div>
-    <p style="font-size:14px;line-height:1.65;margin-top:8px;opacity:${dark?.78:.88}">${s.text}</p></div>
-  </article>`}).join('');
+    <div style="padding:16px 18px 16px;display:flex;flex-direction:column;flex:1">
+      <div style="display:flex;align-items:baseline;gap:10px"><span class="serif" style="font-size:26px;font-weight:900">${s.road}</span><span style="font-size:12px;letter-spacing:.12em;opacity:.6">${s.kw?'关键词':'旧称'}「${s.old}」</span></div>
+      <p style="font-size:14.5px;line-height:1.7;margin-top:8px;opacity:.88">${s.text}</p>
+      <p style="margin-top:auto;padding-top:10px;font-size:11px;line-height:1.5;opacity:.5">来源：${s.src}</p>
+    </div>
+  </article>`).join('');
+});
 
-const max=Math.max(...COUNTS.map(c=>c[1]));
-document.getElementById('bars').innerHTML=COUNTS.map(([n,a,b])=>`
-  <div style="display:grid;grid-template-columns:130px 1fr;align-items:center;gap:16px">
-    <div style="font-size:14px;font-weight:600">${n}</div>
-    <div style="display:flex;flex-direction:column;gap:5px">
-      <div style="display:flex;align-items:center;gap:10px"><i style="height:16px;width:${a/max*380}px;min-width:6px;border-radius:0 8px 8px 0;background:var(--ink)"></i><span class="num" style="font-size:15px">${a}</span></div>
-      <div style="display:flex;align-items:center;gap:10px"><i style="height:16px;width:${b/max*380}px;min-width:6px;border-radius:0 8px 8px 0;background:var(--blue-2)"></i><span class="num" style="font-size:15px;color:var(--mute)">${b}</span></div>
-    </div>
-  </div>`).join('');
+$('compare').innerHTML=`<div style="display:grid;grid-template-columns:90px 1fr 1.5fr;font-size:12px;letter-spacing:.14em;color:var(--mute);padding-bottom:8px;border-bottom:1.5px solid var(--ink)"><span></span><span>走之前我们知道</span><span>查完才知道</span></div>`+
+  COMPARE.map(([r,a,b])=>`<div style="display:grid;grid-template-columns:90px 1fr 1.5fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5;align-items:center">
+    <span class="serif" style="font-weight:900;font-size:16px">${r}</span><span style="color:var(--mute)">${a}</span><span style="font-weight:600">${b}</span></div>`).join('');
 
-const OPP_STYLE={y:['var(--yellow)','var(--ink)'],ink:['var(--ink)','var(--paper)'],b:['var(--blue)','var(--ink)'],p:['var(--paper-2)','var(--ink)']};
-document.getElementById('opps').innerHTML=OPPS.map((o,k)=>{const [bg,fg]=OPP_STYLE[o.style];return `
-  <article class="rise d${k+1}" style="background:${bg};color:${fg};border-radius:20px;padding:28px 30px;display:flex;flex-direction:column;position:relative">
+const OPP_STYLE={y:['var(--yellow)','var(--ink)'],ink:['#33312D','var(--paper)'],b:['var(--blue)','var(--ink)'],p:['var(--paper-2)','var(--ink)']};
+$('opps').innerHTML=OPPS.map((o,k)=>{const [bg,fg]=OPP_STYLE[o.style];return `
+  <article class="rise d${k+1}" style="background:${bg};color:${fg};border-radius:20px;padding:26px 30px;display:flex;flex-direction:column">
     <div style="display:flex;justify-content:space-between;align-items:center">
-      <span class="serif" style="font-size:44px;font-weight:900;line-height:1">${o.k}</span>
-      <span style="width:30px;height:30px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-size:14px">✓</span>
+      <span class="serif" style="font-size:42px;font-weight:900;line-height:1">${o.k}</span>
+      <span class="num" style="font-size:18px;opacity:.5">0${k+1}</span>
     </div>
-    <div class="h-m" style="font-size:24px;margin-top:18px">${o.title}</div>
+    <div class="h-m" style="font-size:23px;margin-top:14px">${o.title}</div>
     <div style="margin-top:auto;display:grid;grid-template-columns:44px 1fr;gap:8px 10px;font-size:14px;line-height:1.55">
       <span style="opacity:.55">痛点</span><span>${o.pain}</span>
       <span style="opacity:.55">机会</span><span style="font-weight:600">${o.idea}</span>
     </div>
   </article>`}).join('');
 
-/* ---------- 翻页 ---------- */
-const slides=[...document.querySelectorAll('.slide')], stage=document.getElementById('stage');
+$('dirs').innerHTML=DIRS.map((d,k)=>{const [bg,fg]=OPP_STYLE[d.style];return `
+  <article class="rise d${k+1}" style="background:${bg};color:${fg};border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+    <div class="ph img" style="height:180px;flex:none;background-image:url(photos/${d.img})"><span class="tag">${d.tag}</span></div>
+    <div style="padding:20px 26px;display:flex;flex-direction:column;flex:1">
+      <div style="display:flex;align-items:baseline;justify-content:space-between"><span class="serif" style="font-size:32px;font-weight:900">${d.name}</span><span class="num" style="font-size:18px;opacity:.5">0${k+1}</span></div>
+      <p style="font-size:14px;line-height:1.7;margin-top:10px;opacity:.88">${d.how}</p>
+      <p style="margin-top:auto;font-size:14px;font-weight:600;line-height:1.5">→ ${d.why}</p>
+    </div>
+  </article>`}).join('');
+
+$('refs').innerHTML=REFS.map(r=>`<li>${r}</li>`).join('');
+$('credits').innerHTML=CREDITS;
+
+/* ================= 翻页 ================= */
+const slides=[...document.querySelectorAll('.slide')], stage=$('stage');
 let cur=0;
 function fit(){const w=innerWidth||document.documentElement.clientWidth||1600,h=innerHeight||document.documentElement.clientHeight||900;const k=Math.min(w/1600,h/900);stage.style.transform=`scale(${k>0?k:1})`}
 function go(n){
   cur=Math.max(0,Math.min(slides.length-1,n));
   slides.forEach((s,i)=>{s.classList.toggle('active',i===cur);s.classList.toggle('before',i<cur)});
-  document.getElementById('count').textContent=`${cur+1} / ${slides.length}`;
-  document.getElementById('progress').style.width=`${(cur+1)/slides.length*100}%`;
+  $('count').textContent=`${cur+1} / ${slides.length}`;
+  $('progress').style.width=`${(cur+1)/slides.length*100}%`;
   try{history.replaceState(null,'',`#${cur+1}`)}catch(e){}
 }
 addEventListener('resize',fit);addEventListener('load',fit);setTimeout(fit,300);
@@ -598,9 +615,7 @@ addEventListener('keydown',e=>{
   else if(e.key==='f'||e.key==='F')toggleFs();
 });
 function toggleFs(){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
-document.getElementById('prev').onclick=()=>go(cur-1);
-document.getElementById('next').onclick=()=>go(cur+1);
-document.getElementById('fs').onclick=toggleFs;
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);$('fs').onclick=toggleFs;
 let wheelLock=0;
 addEventListener('wheel',e=>{const now=Date.now();if(now-wheelLock<700||Math.abs(e.deltaY)<30)return;wheelLock=now;go(cur+(e.deltaY>0?1:-1))},{passive:true});
 let tx=null;
