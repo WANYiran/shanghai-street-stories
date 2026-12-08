@@ -466,7 +466,7 @@ const STORIES = [ // stop = 第 3 页路线节点编号；street = 地图上要�
    text:'大新公司开业，装了一部当时少见的自动扶梯。专程来坐扶梯的人太多，公司只好卖票限流。',src:'新民晚报《百货巨头的高光时刻》（2020.10.17）'},
   {stop:2,street:'西藏中路',road:'西藏南路',old:'大世界',kw:true,img:'ya-dashijie.jpg',year:'1917',
    text:'大世界开业，两角大洋就能从中午玩到半夜，看戏、照哈哈镜，普通人也玩得起。“不到大世界，枉来大上海。”',src:'上观新闻《大世界起落背后是百年上海人口变迁史》；看看新闻'},
-  {stop:3,street:'延安东路',road:'延安东路',old:'洋泾浜',kw:true,img:'ya-1990s.jpg',year:'1914',
+  {stop:3,street:'延安东路',road:'延安东路',old:'洋泾浜',kw:true,img:'ya-street.jpg',year:'1914',
    text:'这条路原来是一条河，叫洋泾浜，隔开英法租界。1914 年动工填平，修成爱多亚路，1950 年改名延安东路。',src:'解放日报《上海这条路，以革命圣地“延安”命名》；《上海地名志》'},
   {stop:4,street:'福州路',road:'福州路',old:'四马路',img:'fz-street.jpg',year:'300 多家',
    text:'抗战前这条街上有 300 多家新旧书店。今年中秋前，杏花楼总店买月饼的人络绎不绝，不少年轻人是买给长辈。',src:'黄浦区政府《福州路文化街》；东方网（2026.09.18）'},
@@ -521,7 +521,7 @@ const REFS = [
   '光明日报《文摘报》《“情人墙”：外滩的爱情记忆》（2013.09.21）；上观新闻《去外滩谈恋爱，难忘那堵“情人墙”》',
   '央视新闻（新浪转载）《新闻透视：他们，“拼”出〈繁花〉黄河路》；澎湃新闻《〈繁花〉后的黄河路》'
 ];
-const CREDITS = 'Wikimedia Commons（CC BY-SA）：Sandra Cohen-Rose &amp; Colin Rose（南京东路×西藏中路）、そらみみ（南京东路步行街两张）、Wishva de Silva（南京东路×外滩）、Aonami toNagoya（九江路×西藏中路）、Fayhoo（扬子饭店）、Kmchang28（汉口路×西藏中路）、Windmemories（大世界）、WQL（共舞台）、N509FZ（临江路口）。网络图片：澎湃新闻·同济大学北京东路街区城市研究团队（五金店）、新浪财经·林溪声（申报馆）、人民网·杨文全（中央商场）、太平洋摄影（福州路）、搜狐（黄河路）、澎湃新闻（90 年代延安东路）、百家号（望平街、1987 年外滩防汛墙）。全部图片已统一调色，仅用于课程汇报，不作商用。';
+const CREDITS = 'Wikimedia Commons（CC BY-SA）：Sandra Cohen-Rose &amp; Colin Rose（南京东路×西藏中路）、そらみみ（南京东路步行街两张）、Wishva de Silva（南京东路×外滩）、Aonami toNagoya（九江路×西藏中路）、Fayhoo（扬子饭店）、Kmchang28（汉口路×西藏中路）、Windmemories（大世界）、WQL（共舞台）、N509FZ（临江路口）。网络图片：澎湃新闻·同济大学北京东路街区城市研究团队（五金店）、新浪财经·林溪声（申报馆）、人民网·杨文全（中央商场）、太平洋摄影（福州路）、搜狐（黄河路）、澎湃新闻（延安东路高架）、百家号（望平街、1987 年外滩防汛墙）。全部图片已统一调色，仅用于课程汇报，不作商用。';
 
 /* ================= 渲染：路网图 ================= */
 const SVGNS='http://www.w3.org/2000/svg';
@@ -536,7 +536,7 @@ function drawMap(svg){
   el('path',{d:`M${R+10} ${T-40}C${R+40} 200 ${R+20} 480 ${R+50} ${B+40}L900 ${B+40}L900 ${T-40}Z`,fill:'rgba(28,27,25,.08)'},svg);
   EW.forEach(s=>{const h=on(s.name);
     el('line',{x1:L+40,y1:s.y,x2:R,y2:s.y,stroke:ink,'stroke-width':(s.wide?5:2.2)*(mini&&h?1.7:1),opacity:h?.7:.22},svg);
-    el('text',{x:NS[0].x-28,y:s.y+fs.ew*.34,'text-anchor':'end','font-size':fs.ew,'font-family':serif,'font-weight':700,fill:ink,opacity:h?1:.32},svg,s.name);
+    el('text',{x:NS[0].x-(mini?48:28),y:s.y+fs.ew*.34,'text-anchor':'end','font-size':fs.ew,'font-family':serif,'font-weight':700,fill:ink,opacity:h?1:.32},svg,s.name);
   });
   NS.forEach(s=>{const h=on(s.name);
     const y1=s.from!=null?EW[s.from].y:T, y2=s.to!=null?EW[s.to].y:B;
